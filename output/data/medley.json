@@ -365,7 +365,7 @@
           "variation_id": "V7UXL2H4DUYJY253UO2BH4ZM",
           "name": "Biscuit - Bacon Egg & Cheese",
           "price": "$7.00",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://square-production.s3.amazonaws.com/files/fa29b34f51b177f6c478910f3a64f15aa708bde6/original.jpeg",
           "description": "Grab-and-Go Egg & Cheese with Caramelized Peppered Bacon on a Croissant Dough Biscuit"
@@ -375,7 +375,7 @@
           "variation_id": "PMGVCW24TY6IRXMSHH4RYGA2",
           "name": "Biscuit - Egg & Cheese",
           "price": "$5.00",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://square-production.s3.amazonaws.com/files/df46a6da96e8ee8720a0e218d4e979afb9b4ae71/original.jpeg",
           "description": "Grab-and-Go Amish Egg & Cheese on a Croissant Dough Biscuit"
@@ -417,5 +417,6 @@
         }
       ]
     }
-  ]
+  ],
+  "inventory_patched_at": "2026-11-28T17:09:14.598Z"
 }
