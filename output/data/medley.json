@@ -227,7 +227,7 @@
           "variation_id": "5TY6Q3Z77FKK3UPAPA4NSU4J",
           "name": "Paleo - Peppermint Patty",
           "price": "$4.75",
-          "sold_out": true,
+          "sold_out": false,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a9430f688624898df535b545b6af2b5b3f0b27c6/original.jpeg",
           "description": "Our chocolate peppermint paleo cake, garnished with peppermint palm whip and smothered in a paleo chocolate shell (made with gluten free ingredients)"
@@ -407,5 +407,6 @@
         }
       ]
     }
-  ]
+  ],
+  "inventory_patched_at": "2026-12-01T21:42:53.662Z"
 }
