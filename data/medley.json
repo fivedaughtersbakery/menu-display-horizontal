@@ -307,7 +307,7 @@
           "variation_id": "4LEYNOOEAQ3YW5LFFT5K63P2",
           "name": "Roll - Cinnamon Glaze",
           "price": "$6.00",
-          "sold_out": true,
+          "sold_out": false,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/726616e0a3667ad4ba8c279582bef5a40419077a/original.jpeg",
           "description": "A baked brioche roll swirled with butter & cinnamon sugar and topped with Purist vanilla glaze"
@@ -408,5 +408,5 @@
       ]
     }
   ],
-  "inventory_patched_at": "2026-12-01T21:42:55.767Z"
+  "inventory_patched_at": "2026-12-01T21:44:29.621Z"
 }
