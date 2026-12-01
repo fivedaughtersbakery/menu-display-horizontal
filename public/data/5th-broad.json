@@ -1,10 +1,10 @@
 {
   "location_id": "L862ACB6EPKVT",
   "location_name": "5th & Broadway",
-  "generated_at": "2026-12-01T05:31:12.137Z",
+  "generated_at": "2026-12-01T06:02:58.673Z",
   "source": "FlavorSchedule+Square",
   "section_count": 8,
-  "item_count": 34,
+  "item_count": 33,
   "sections": [
     {
       "name": "Hundred Layer Donuts",
@@ -70,54 +70,54 @@
           "description": "Dipped in milk chocolate and topped with naturally dyed sprinkles"
         },
         {
-          "item_id": "01009",
-          "variation_id": "LLEYQ7TBTYWRJG3WONLOQUZV",
-          "name": "Salted Caramel Apple",
+          "item_id": "01023",
+          "variation_id": "YWXRY2CDWPZXCVFWRCG3IKZE",
+          "name": "Spiced Honey Cheesecake",
           "price": "$5.35",
-          "sold_out": true,
+          "sold_out": false,
           "preorder_only": false,
-          "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/ac07564fc227d545c49c2d00f63ba250493238d5/original.jpeg",
-          "description": "Rolled in cinnamon sugar, topped with a spiced apple glaze, topped with a dark cinnamon caramel and sprinkled with coarse salt"
+          "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/5da0daa225776ca453bcbf0f51460732e6b2309a/original.jpeg",
+          "description": "Rolled in cinnamon sugar, crowned with a spiced cream cheese frosting and a generous drizzle of local honey"
         },
         {
-          "item_id": "01010",
-          "variation_id": "WZRXPDUQICIRZL7TQXK2OEJA",
-          "name": "Cinnamon Cream Cheese",
+          "item_id": "01052",
+          "variation_id": "LSPH25HQ6MYNPU4GNTPAWHAH",
+          "name": "Gingerbread Latte",
           "price": "$5.35",
-          "sold_out": true,
+          "sold_out": false,
           "preorder_only": false,
-          "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/5867b5d9c43fbe4dce544b23b9cac07673ce0881/original.jpeg",
-          "description": "Rolled in cinnamon sugar, generously topped with cinnamon cream cheese frosting, a puff of our original cream cheese frosting and lightly dusted with cinnamon"
+          "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/86952277a65775890f992d3a0a0e4f2b1d05b364/original.jpeg",
+          "description": "Rolled in coffee sugar, topped with our gingerbread glaze, a puff of vanilla buttercream and finished with housemade ginger cookie crumbles"
         },
         {
-          "item_id": "01033",
-          "variation_id": "HPSERYWP2A7BMR2W5RI3UVFL",
-          "name": "Pumpkin Spice Latte",
+          "item_id": "01060",
+          "variation_id": "MJ57QDXWDIP66LRUFQGZ46LI",
+          "name": "Sugar Cookie",
+          "price": "$5.35",
+          "sold_out": false,
+          "preorder_only": false,
+          "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/9a22b323f9c970e543d18a884214d9d7096f3fc9/original.jpeg",
+          "description": "Infused with a sugar cookie buttercream, topped with creamy sugar cookie frosting, and hand-dipped in red and green crunchy sugar sprinkles (nut allergen)"
+        },
+        {
+          "item_id": "01078",
+          "variation_id": "7N6EOHVBGPSIMQ2HBBVHR7ZD",
+          "name": "White Chocolate Mocha",
+          "price": "$5.35",
+          "sold_out": false,
+          "preorder_only": false,
+          "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e2cbe7799c7259fb0c77799d38b177a8e09ce2c2/original.jpeg",
+          "description": "Hand-dipped in a white chocolate shell, topped with a coffee cream layer and garnished with a small cluster of chocolate covered coffee beans"
+        },
+        {
+          "item_id": "01229",
+          "variation_id": "HM7RUHVRJ3LMM3ZC7JVZ5UBG",
+          "name": "Sugar Plum",
           "price": "$5.70",
-          "sold_out": true,
+          "sold_out": false,
           "preorder_only": false,
-          "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a7cc437a7ee9d010b5af3a0bb7886ee6bb40f2b4/original.jpeg",
-          "description": "Rolled in coffee sugar, infused with a pumpkin coffee cream cheese whip, topped with pumpkin spice glaze, a puff of vanilla cream and a dusting of cinnamon"
-        },
-        {
-          "item_id": "01036",
-          "variation_id": "LZB6X76AT4PEIU6HJU4HNWMV",
-          "name": "S'mores",
-          "price": "$5.70",
-          "sold_out": true,
-          "preorder_only": false,
-          "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e1e83a4e6611aff1d3a79d97f768246633adebf3/original.jpeg",
-          "description": "Infused with graham cracker cream, dipped in dark chocolate, topped with a torched house-made marshmallow, and sprinkled with graham cracker crumbs. Contains grass-fed beef gelatin"
-        },
-        {
-          "item_id": "01140",
-          "variation_id": "QFGEIHMMPVJC2KUGKDRJ7HUA",
-          "name": "Huckleberry Glaze",
-          "price": "$5.35",
-          "sold_out": true,
-          "preorder_only": false,
-          "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/784607e98dbb4c2abc7239e937a062b7974d4a06/original.jpeg",
-          "description": "Dipped in a tart and vibrant huckleberry glaze"
+          "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/22e27fa11fe2e9da18ad18ad32c215bbc8580a92/original.jpeg",
+          "description": "Rolled in Sparkling Sugar, infused with a house-made Plum Jam, topped with purple marzipan frosting and a dash of fairy dust sprinkles. Contains nuts"
         }
       ]
     },
@@ -145,34 +145,24 @@
           "description": "dipped in milk chocolate and topped with naturally-dyed sprinkles"
         },
         {
-          "item_id": "02016",
-          "variation_id": "XBIHTUUQVY7I277OOOHUYZI5",
-          "name": "Mini Cinnamon Cream Cheese",
+          "item_id": "02026",
+          "variation_id": "ACHVCOOHC7Z5CNERG5BDWRFT",
+          "name": "Mini Sugar Cookie",
           "price": "$3.00",
-          "sold_out": true,
+          "sold_out": false,
           "preorder_only": false,
-          "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/34043c44f1c98fad443a300765fe606c05e31e60/original.jpeg",
-          "description": "Topped with cinnamon cream cheese frosting, a puff of our original cream cheese frosting and dusted with cinnamon"
+          "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/4117f88b917b9b75dca535a2ca11101b17815aff/original.jpeg",
+          "description": "Filled with a sugar cookie buttercream, topped with creamy sugar cookie frosting, and hand-dipped in red and green crunchy sugar sprinkles (nut allergen)"
         },
         {
-          "item_id": "02019",
-          "variation_id": "IACOAEUPYZ3XFBRF7AQBJBP4",
-          "name": "Mini Huckleberry Glaze",
-          "price": "$2.75",
-          "sold_out": true,
+          "item_id": "02047",
+          "variation_id": "D3ZMJCHPPPUQI7LIVSAI5DYO",
+          "name": "Mini Gingerbread Latte",
+          "price": "$3.00",
+          "sold_out": false,
           "preorder_only": false,
-          "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/29151f02215f80802f3d270c63fcc189db25cf0c/original.jpeg",
-          "description": "Topped with huckleberry glaze"
-        },
-        {
-          "item_id": "02025",
-          "variation_id": "4FN3BDYASE7TCV7GBZ4EFXZJ",
-          "name": "Mini Spiced Apple Glaze",
-          "price": "$2.75",
-          "sold_out": true,
-          "preorder_only": false,
-          "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/59dfae29cbdf8134a5e4da5c80989ca339d214b1/original.jpeg",
-          "description": "Rolled in cinnamon sugar and topped with spiced apple glaze"
+          "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/dc17884af867c1660aa8ecc11428e2a16469cf67/original.jpeg",
+          "description": "Rolled in coffee sugar, topped with our gingerbread glaze, a puff of vanilla buttercream and finished with housemade ginger cookie crumbles"
         },
         {
           "item_id": "02065",
@@ -200,14 +190,14 @@
           "description": "Our signature chocolate chip paleo base hand-dipped in dark chocolate and sprinkled with coarse sea salt"
         },
         {
-          "item_id": "04019",
-          "variation_id": "PPIFB5EWCCUMMZ72RKLSD5CU",
-          "name": "Paleo - Chocolate Pumpkin",
+          "item_id": "04012",
+          "variation_id": "5TY6Q3Z77FKK3UPAPA4NSU4J",
+          "name": "Paleo - Peppermint Patty",
           "price": "$4.75",
-          "sold_out": true,
+          "sold_out": false,
           "preorder_only": false,
-          "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e81033a78d683bcc400259efa937dad7827a2b20/original.jpeg",
-          "description": "Our pumpkin paleo cake base flavored with fall spices and orange zest, topped with a paleo chocolate drizzle. (Made with gluten-free ingredients)"
+          "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a9430f688624898df535b545b6af2b5b3f0b27c6/original.jpeg",
+          "description": "Our chocolate peppermint paleo cake, garnished with peppermint palm whip and smothered in a paleo chocolate shell (made with gluten free ingredients)"
         }
       ]
     },
@@ -235,24 +225,24 @@
           "description": "Our yeast-raised donut hand-dipped in creamy milk chocolate and topped with naturally dyed sprinkles"
         },
         {
-          "item_id": "03038",
-          "variation_id": "E5IFQ5VGYMUCWRTVCC66VYY3",
-          "name": "Yeast Raised - Huckleberry Glaze",
+          "item_id": "03008",
+          "variation_id": "ZKJK47A4W4K74JP6UN3ZT345",
+          "name": "Yeast Raised - Cinnamon Sugar Toast",
           "price": "$3.25",
-          "sold_out": true,
+          "sold_out": false,
           "preorder_only": false,
-          "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/4d5b60613a9fabdd22bf71c524db825637201b54/original.jpeg",
-          "description": "(Made with vegan ingredients) dipped in a tart and vibrant huckleberry glaze"
+          "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/5bb0aa2bff6860206db9a312401dfc1b60873175/original.jpeg",
+          "description": "(Made with vegan ingredients) dipped in melted vegan butter and rolled in cinnamon sugar"
         },
         {
-          "item_id": "03131",
-          "variation_id": "SLILL72SLR3ITDIKZFHLIEAS",
-          "name": "Yeast Raised - Apple Cider Glaze",
+          "item_id": "03035",
+          "variation_id": "3P6BREEJQTMVMU4IISKBMBIM",
+          "name": "Yeast Raised - Sugar Cookie",
           "price": "$3.25",
-          "sold_out": true,
+          "sold_out": false,
           "preorder_only": false,
-          "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/d982da140fe9fdca3ea5a1cc288a4f68a619cd46/original.jpeg",
-          "description": "(Made with vegan ingredients) Our yeast-raised donut topped with a warm, spiced apple glaze"
+          "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/91581b63850f7c57dba7e18c61c40097edf171c5/original.jpeg",
+          "description": "(Made with vegan ingredients, nut allergen) our yeast-raised donut dipped in sugar cookie icing and crunchy decorating sugar"
         },
         {
           "item_id": "03999",
