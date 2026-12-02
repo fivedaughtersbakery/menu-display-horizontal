@@ -44,7 +44,7 @@
           "variation_id": "DH7OASIEM3KVR33BVRTJ3CSR",
           "name": "Maple Glaze",
           "price": "$5.35",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/239de52076be605e6d416816f9403db3b95ee494/original.jpeg",
           "description": "Rolled in sugar, infused with vanilla buttercream, topped with maple glaze and dusted with cinnamon"
@@ -94,7 +94,7 @@
           "variation_id": "MJ57QDXWDIP66LRUFQGZ46LI",
           "name": "Sugar Cookie",
           "price": "$5.35",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/9a22b323f9c970e543d18a884214d9d7096f3fc9/original.jpeg",
           "description": "Infused with a sugar cookie buttercream, topped with creamy sugar cookie frosting, and hand-dipped in red and green crunchy sugar sprinkles (nut allergen)"
@@ -104,7 +104,7 @@
           "variation_id": "7N6EOHVBGPSIMQ2HBBVHR7ZD",
           "name": "White Chocolate Mocha",
           "price": "$5.35",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e2cbe7799c7259fb0c77799d38b177a8e09ce2c2/original.jpeg",
           "description": "Hand-dipped in a white chocolate shell, topped with a coffee cream layer and garnished with a small cluster of chocolate covered coffee beans"
@@ -374,5 +374,6 @@
         }
       ]
     }
-  ]
+  ],
+  "inventory_patched_at": "2026-12-02T19:08:44.675Z"
 }
