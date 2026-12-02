@@ -6,10 +6,13 @@
 import { copyFileSync, mkdirSync, existsSync, readFileSync, readdirSync, rmSync } from 'fs';
 import { basename, join, dirname } from 'path';
 
+// The repos live in the fivedaughtersbakery GitHub org (moved from jwal7000, Dec 2026). The deploy script also
+// sets REPO_* on the jobs, so a redeploy keeps them.
+const OWNER = process.env.REPO_OWNER || 'fivedaughtersbakery';
 export const REPOS = {
-  horizontal: process.env.REPO_HORIZONTAL || 'jwal7000/menu-display-horizontal',
-  portrait:   process.env.REPO_PORTRAIT   || 'jwal7000/menu-display-portrait',
-  beverages:  process.env.REPO_BEVERAGES  || 'jwal7000/menu-display-beverages',
+  horizontal: process.env.REPO_HORIZONTAL || `${OWNER}/menu-display-horizontal`,
+  portrait:   process.env.REPO_PORTRAIT   || `${OWNER}/menu-display-portrait`,
+  beverages:  process.env.REPO_BEVERAGES  || `${OWNER}/menu-display-beverages`,
 };
 
 // Timestamp-only changes are skipped, but each file is still refreshed at least this often.

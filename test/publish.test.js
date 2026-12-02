@@ -16,7 +16,7 @@ const git = (cwd, ...args) => execFileSync('git', ['-C', cwd, '-c', 'user.name=t
 
 /** Creates a bare repo with the given { branch: { path: content } } and returns its path. */
 function makeRemote(name, branches) {
-  const bare = join(root, 'jwal7000', `${name}.git`);
+  const bare = join(root, 'fivedaughtersbakery', `${name}.git`);
   mkdirSync(bare, { recursive: true });
   execFileSync('git', ['init', '--bare', '--quiet', '-b', 'main', bare]);
   for (const [branch, files] of Object.entries(branches)) {
@@ -235,7 +235,7 @@ test('buildBeverageMenu leaves a byte-for-byte copy of the config it used in out
 test('a push race is retried from a fresh clone and keeps the other writer\'s commit', async () => {
   let attempt = 0;
   const target = {
-    repo: 'jwal7000/menu-display-beverages', branch: 'main', label: 'race',
+    repo: 'fivedaughtersbakery/menu-display-beverages', branch: 'main', label: 'race',
     apply: async (dir) => {
       attempt++;
       if (attempt === 1) {
@@ -261,7 +261,7 @@ test('DRY_RUN commits locally but never pushes', async () => {
   process.env.DRY_RUN = '1';
   try {
     const n = commits(B, 'main');
-    const target = { repo: 'jwal7000/menu-display-beverages', branch: 'main', label: 'dry',
+    const target = { repo: 'fivedaughtersbakery/menu-display-beverages', branch: 'main', label: 'dry',
       apply: async (dir) => { writeFileSync(join(dir, 'public/data/bev-medley.json'), '{"v":99}'); return ['public/data/bev-medley.json']; } };
     const { failed } = await publish.publishTargets([target], 'chore: dry', { name: 'bot', email: 'b@b' });
     assert.deepEqual(failed, []);
@@ -277,9 +277,9 @@ test('a failing target is reported without stopping the others, and tokens are s
   try {
     delete process.env.GIT_BASE_URL;
     process.env.GITHUB_TOKEN = 'ghp_SECRET123';
-    const bad  = { repo: 'jwal7000/does-not-exist-xyz', branch: 'main', label: 'bad', apply: async () => [] };
+    const bad  = { repo: 'fivedaughtersbakery/does-not-exist-xyz', branch: 'main', label: 'bad', apply: async () => [] };
     process.env.GIT_BASE_URL = `file://${root}`;
-    const good = { repo: 'jwal7000/menu-display-portrait', branch: 'main', label: 'good', apply: async () => [] };
+    const good = { repo: 'fivedaughtersbakery/menu-display-portrait', branch: 'main', label: 'good', apply: async () => [] };
     const { failed } = await publish.publishTargets([bad, good], 'x', { name: 'b', email: 'b@b' });
     assert.deepEqual(failed, ['bad']);
   } finally {
@@ -299,7 +299,7 @@ test('DRY_RUN with DRY_RUN_URL uploads changed files to GCS (gcs.js loaded on de
   process.env.DRY_RUN_URL = 'gs://test-bucket/dry-run/';
   try {
     const n = commits(B, 'main');
-    const target = { repo: 'jwal7000/menu-display-beverages', branch: 'main', label: 'dry-upload',
+    const target = { repo: 'fivedaughtersbakery/menu-display-beverages', branch: 'main', label: 'dry-upload',
       apply: async (dir) => { writeFileSync(join(dir, 'public/data/bev-the-gulch.json'), '{"v":"dry"}'); return ['public/data/bev-the-gulch.json']; } };
     const { failed } = await publish.publishTargets([target], 'chore: dry', { name: 'bot', email: 'b@b' });
     assert.deepEqual(failed, []);

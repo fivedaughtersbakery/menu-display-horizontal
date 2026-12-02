@@ -22,6 +22,9 @@ set -euo pipefail
 
 # ── Settings ──────────────────────────────────────────────────────────────────
 PROJECT="${PROJECT:-analytics-link-370416}"
+# GitHub owner of the three menu repos (moved from jwal7000 to the org, Dec 2026).
+REPO_OWNER="${REPO_OWNER:-fivedaughtersbakery}"
+export REPO_OWNER
 REGION="${REGION:-us-central1}"
 SQL_INSTANCE="${SQL_INSTANCE:-analytics-link-370416:us-central1:fivedaughtersbakery}"
 BUCKET="${BUCKET:-analytics-link-370416-menu}"
@@ -258,6 +261,8 @@ cmd_jobs() {
     info "promos: off (no dropbox-credentials secret)"
   fi
   env_vars="$env_vars,DROPBOX_PROMO_ROOT=$DROPBOX_PROMO_ROOT,DROPBOX_CAROUSEL_ROOT=$DROPBOX_CAROUSEL_ROOT"
+  # Where the jobs publish. --set-env-vars replaces the whole list, so these must be here to survive a redeploy.
+  env_vars="$env_vars,REPO_HORIZONTAL=$REPO_OWNER/menu-display-horizontal,REPO_PORTRAIT=$REPO_OWNER/menu-display-portrait,REPO_BEVERAGES=$REPO_OWNER/menu-display-beverages"
 
   for job in $JOBS; do
     local key="${job//-/_}" timeout_var
@@ -333,7 +338,7 @@ for dirpath, _, files in os.walk(root):
     for f in files:
         local = os.path.join(dirpath, f)
         repo, branch, *path = os.path.relpath(local, root).split(os.sep)
-        url = f"https://raw.githubusercontent.com/jwal7000/{repo}/{branch}/{'/'.join(path)}"
+        url = f"https://raw.githubusercontent.com/{os.environ.get('REPO_OWNER', 'fivedaughtersbakery')}/{repo}/{branch}/{'/'.join(path)}"
         try:
             live = json.load(urllib.request.urlopen(url, timeout=20))
         except Exception as e:
