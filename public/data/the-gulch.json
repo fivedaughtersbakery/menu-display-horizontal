@@ -1,7 +1,7 @@
 {
   "location_id": "L4CQJADFVPZC9",
   "location_name": "The Gulch",
-  "generated_at": "2026-12-02T14:41:36.887Z",
+  "generated_at": "2026-12-02T14:50:37.752Z",
   "source": "FlavorSchedule+Square",
   "section_count": 8,
   "item_count": 33,
@@ -209,7 +209,7 @@
           "variation_id": "XGVB3BNK4LODSHONPOW5DO6A",
           "name": "Yeast Raised - Purist",
           "price": "$3.00",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a6092f86b22f9f2912748af2d2505b00ae50bcea/original.jpeg",
           "description": "(Made with vegan ingredients) our yeast-raised donut hand-dipped in a vanilla bean glaze"
@@ -229,7 +229,7 @@
           "variation_id": "ZKJK47A4W4K74JP6UN3ZT345",
           "name": "Yeast Raised - Cinnamon Sugar Toast",
           "price": "$3.25",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/5bb0aa2bff6860206db9a312401dfc1b60873175/original.jpeg",
           "description": "(Made with vegan ingredients) dipped in melted vegan butter and rolled in cinnamon sugar"
@@ -239,7 +239,7 @@
           "variation_id": "3P6BREEJQTMVMU4IISKBMBIM",
           "name": "Yeast Raised - Sugar Cookie",
           "price": "$3.25",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/91581b63850f7c57dba7e18c61c40097edf171c5/original.jpeg",
           "description": "(Made with vegan ingredients, nut allergen) our yeast-raised donut dipped in sugar cookie icing and crunchy decorating sugar"
@@ -249,7 +249,7 @@
           "variation_id": "GUUAMMLNJSMQACNF4DBG3N6P",
           "name": "Yeast Raised - Apple Fritter",
           "price": "$4.00",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/df8d41375bcde62d6bb0db108795b176d8582811/original.jpeg",
           "description": "(Made with vegan ingredients) our yeast-raised dough studded with fresh apple pieces, fried and topped with a warm, spiced apple glaze"
