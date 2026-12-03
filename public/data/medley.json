@@ -1,7 +1,7 @@
 {
   "location_id": "LDR9H5M3GQKXF",
   "location_name": "Medley",
-  "generated_at": "2026-12-03T20:02:19.106Z",
+  "generated_at": "2026-12-03T20:11:48.599Z",
   "source": "FlavorSchedule+Square",
   "section_count": 9,
   "item_count": 37,
@@ -24,7 +24,7 @@
           "variation_id": "6W4RPTRTDRXHQ47PS44P37MG",
           "name": "The Purist",
           "price": "$4.75",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a96db63ace29b6657522eee9c7350567137ae2de/original.jpeg",
           "description": "Dipped in vanilla bean glaze"
@@ -192,7 +192,7 @@
           "variation_id": "D3ZMJCHPPPUQI7LIVSAI5DYO",
           "name": "Mini Gingerbread Latte",
           "price": "$3.00",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/dc17884af867c1660aa8ecc11428e2a16469cf67/original.jpeg",
           "description": "Rolled in coffee sugar, topped with our gingerbread glaze, a puff of vanilla buttercream and finished with housemade ginger cookie crumbles"
