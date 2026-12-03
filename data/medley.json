@@ -182,7 +182,7 @@
           "variation_id": "ACHVCOOHC7Z5CNERG5BDWRFT",
           "name": "Mini Sugar Cookie",
           "price": "$3.00",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/4117f88b917b9b75dca535a2ca11101b17815aff/original.jpeg",
           "description": "Filled with a sugar cookie buttercream, topped with creamy sugar cookie frosting, and hand-dipped in red and green crunchy sugar sprinkles (nut allergen)"
@@ -407,5 +407,6 @@
         }
       ]
     }
-  ]
+  ],
+  "inventory_patched_at": "2026-12-03T19:25:09.574Z"
 }
