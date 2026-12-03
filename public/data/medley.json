@@ -1,7 +1,7 @@
 {
   "location_id": "LDR9H5M3GQKXF",
   "location_name": "Medley",
-  "generated_at": "2026-12-03T19:20:42.065Z",
+  "generated_at": "2026-12-03T19:31:07.700Z",
   "source": "FlavorSchedule+Square",
   "section_count": 9,
   "item_count": 37,
@@ -182,7 +182,7 @@
           "variation_id": "ACHVCOOHC7Z5CNERG5BDWRFT",
           "name": "Mini Sugar Cookie",
           "price": "$3.00",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/4117f88b917b9b75dca535a2ca11101b17815aff/original.jpeg",
           "description": "Filled with a sugar cookie buttercream, topped with creamy sugar cookie frosting, and hand-dipped in red and green crunchy sugar sprinkles (nut allergen)"
