@@ -1,7 +1,7 @@
 {
   "location_id": "L4CQJADFVPZC9",
   "location_name": "The Gulch",
-  "generated_at": "2026-12-03T17:02:35.861Z",
+  "generated_at": "2026-12-03T17:11:32.450Z",
   "source": "FlavorSchedule+Square",
   "section_count": 8,
   "item_count": 33,
@@ -104,7 +104,7 @@
           "variation_id": "7N6EOHVBGPSIMQ2HBBVHR7ZD",
           "name": "White Chocolate Mocha",
           "price": "$5.35",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e2cbe7799c7259fb0c77799d38b177a8e09ce2c2/original.jpeg",
           "description": "Hand-dipped in a white chocolate shell, topped with a coffee cream layer and garnished with a small cluster of chocolate covered coffee beans"
@@ -149,7 +149,7 @@
           "variation_id": "ACHVCOOHC7Z5CNERG5BDWRFT",
           "name": "Mini Sugar Cookie",
           "price": "$3.00",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/4117f88b917b9b75dca535a2ca11101b17815aff/original.jpeg",
           "description": "Filled with a sugar cookie buttercream, topped with creamy sugar cookie frosting, and hand-dipped in red and green crunchy sugar sprinkles (nut allergen)"
