@@ -104,7 +104,7 @@
           "variation_id": "7N6EOHVBGPSIMQ2HBBVHR7ZD",
           "name": "White Chocolate Mocha",
           "price": "$5.35",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e2cbe7799c7259fb0c77799d38b177a8e09ce2c2/original.jpeg",
           "description": "Hand-dipped in a white chocolate shell, topped with a coffee cream layer and garnished with a small cluster of chocolate covered coffee beans"
@@ -114,7 +114,7 @@
           "variation_id": "HM7RUHVRJ3LMM3ZC7JVZ5UBG",
           "name": "Sugar Plum",
           "price": "$5.70",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/22e27fa11fe2e9da18ad18ad32c215bbc8580a92/original.jpeg",
           "description": "Rolled in Sparkling Sugar, infused with a house-made Plum Jam, topped with purple marzipan frosting and a dash of fairy dust sprinkles. Contains nuts"
@@ -375,5 +375,5 @@
       ]
     }
   ],
-  "inventory_patched_at": "2026-12-04T16:43:48.478Z"
+  "inventory_patched_at": "2026-12-04T16:51:16.384Z"
 }
