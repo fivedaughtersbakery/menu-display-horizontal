@@ -50,7 +50,7 @@
   // cycle.  Failures are logged but never break the display.
   async function applyStaffOverrides(data, loc) {
     try {
-      const url = `https://raw.githubusercontent.com/jwal7000/menu-display-horizontal/main/public/pastry-overrides-${loc}.json?t=${Date.now()}`;
+      const url = `https://raw.githubusercontent.com/fivedaughtersbakery/menu-display-horizontal/main/public/pastry-overrides-${loc}.json?t=${Date.now()}`;
       const res = await fetch(url);
       if (!res.ok) return;
       const overrides = await res.json();

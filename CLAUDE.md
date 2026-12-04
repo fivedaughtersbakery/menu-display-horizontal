@@ -16,7 +16,7 @@ Square → Cloud SQL (MySQL) → JSON → GitHub Pages → Fire TV Sticks (Fully
 
 The single source for this table in code is `src/lib/locations.js`.
 
-## Repos (owner `jwal7000`, push as `gabenewt`)
+## Repos (owner: the `fivedaughtersbakery` org, moved from `jwal7000` on 2026-12-03; push as `gabenewt`)
 
 | Repo | Serves | Pages source |
 |---|---|---|

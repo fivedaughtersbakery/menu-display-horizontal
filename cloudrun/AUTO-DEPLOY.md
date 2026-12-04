@@ -74,7 +74,7 @@ Either works. Actions keeps one deploy path (the script) and puts results where 
 
 **In GCP (Jonathan, needs IAM admin):**
 
-- A Workload Identity pool and GitHub OIDC provider, with an attribute condition that accepts only `assertion.repository == "jwal7000/menu-display-horizontal"` **and** `assertion.ref == "refs/heads/main"` **and** `assertion.event_name in ["push", "workflow_dispatch"]`. The repo is public, so this is what stops forks and pull requests from ever getting GCP credentials.
+- A Workload Identity pool and GitHub OIDC provider, with an attribute condition that accepts only `assertion.repository == "fivedaughtersbakery/menu-display-horizontal"` **and** `assertion.ref == "refs/heads/main"` **and** `assertion.event_name in ["push", "workflow_dispatch"]`. The repo is public, so this is what stops forks and pull requests from ever getting GCP credentials.
 - `roles/iam.workloadIdentityUser` on the deploy service account for that provider's principal set.
 - Decide which service account (see open questions).
 

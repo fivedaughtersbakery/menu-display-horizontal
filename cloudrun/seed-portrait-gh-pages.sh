@@ -12,7 +12,7 @@ set -euo pipefail
 
 repo=${1:?usage: $0 <menu-display-portrait clone>}
 cd "$repo"
-git remote get-url origin | grep -qi 'jwal7000/menu-display-portrait' || { echo "not a menu-display-portrait clone" >&2; exit 1; }
+git remote get-url origin | grep -qiE '(fivedaughtersbakery|jwal7000)/menu-display-portrait' || { echo "not a menu-display-portrait clone" >&2; exit 1; }
 if git ls-remote --exit-code --heads origin gh-pages >/dev/null; then
   echo "origin already has a gh-pages branch; nothing to seed" >&2; exit 1
 fi
