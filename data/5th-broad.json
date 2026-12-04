@@ -1,7 +1,7 @@
 {
   "location_id": "L862ACB6EPKVT",
   "location_name": "5th & Broadway",
-  "generated_at": "2026-12-04T21:01:54.299Z",
+  "generated_at": "2026-12-04T21:40:43.948Z",
   "source": "FlavorSchedule+Square",
   "section_count": 8,
   "item_count": 33,
@@ -84,7 +84,7 @@
           "variation_id": "LSPH25HQ6MYNPU4GNTPAWHAH",
           "name": "Gingerbread Latte",
           "price": "$5.35",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/86952277a65775890f992d3a0a0e4f2b1d05b364/original.jpeg",
           "description": "Rolled in coffee sugar, topped with our gingerbread glaze, a puff of vanilla buttercream and finished with housemade ginger cookie crumbles"
@@ -94,7 +94,7 @@
           "variation_id": "MJ57QDXWDIP66LRUFQGZ46LI",
           "name": "Sugar Cookie",
           "price": "$5.35",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/9a22b323f9c970e543d18a884214d9d7096f3fc9/original.jpeg",
           "description": "Infused with a sugar cookie buttercream, topped with creamy sugar cookie frosting, and hand-dipped in red and green crunchy sugar sprinkles (nut allergen)"
