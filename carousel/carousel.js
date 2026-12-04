@@ -40,7 +40,7 @@
     promos:   `../data/promos-${LOC}.json`,
     menu:     `../data/${LOC}.json`,
     bev:      `../data/bev-${LOC}.json`,
-    picks:    `https://raw.githubusercontent.com/jwal7000/menu-display-horizontal/main/public/staff-picks-${LOC}.json`,
+    picks:    `https://raw.githubusercontent.com/fivedaughtersbakery/menu-display-horizontal/main/public/staff-picks-${LOC}.json`,
   };
 
   const state = { photos: [], promos: [], picks: [], menu: null, bev: null };
