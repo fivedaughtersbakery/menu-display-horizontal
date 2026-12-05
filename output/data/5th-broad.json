@@ -1,7 +1,7 @@
 {
   "location_id": "L862ACB6EPKVT",
   "location_name": "5th & Broadway",
-  "generated_at": "2026-12-05T22:01:51.244Z",
+  "generated_at": "2026-12-05T22:10:50.144Z",
   "source": "FlavorSchedule+Square",
   "section_count": 8,
   "item_count": 33,
@@ -74,7 +74,7 @@
           "variation_id": "YWXRY2CDWPZXCVFWRCG3IKZE",
           "name": "Spiced Honey Cheesecake",
           "price": "$5.35",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/5da0daa225776ca453bcbf0f51460732e6b2309a/original.jpeg",
           "description": "Rolled in cinnamon sugar, crowned with a spiced cream cheese frosting and a generous drizzle of local honey"
