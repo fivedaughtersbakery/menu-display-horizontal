@@ -1,7 +1,7 @@
 {
   "location_id": "ECE7YC9G73NXK",
   "location_name": "The Factory",
-  "generated_at": "2026-12-07T00:31:06.958Z",
+  "generated_at": "2026-12-07T00:41:52.065Z",
   "source": "FlavorSchedule+Square",
   "section_count": 8,
   "item_count": 33,
@@ -84,7 +84,7 @@
           "variation_id": "LSPH25HQ6MYNPU4GNTPAWHAH",
           "name": "Gingerbread Latte",
           "price": "$5.35",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/86952277a65775890f992d3a0a0e4f2b1d05b364/original.jpeg",
           "description": "Rolled in coffee sugar, topped with our gingerbread glaze, a puff of vanilla buttercream and finished with housemade ginger cookie crumbles"
