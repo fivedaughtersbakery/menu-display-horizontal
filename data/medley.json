@@ -1,7 +1,7 @@
 {
   "location_id": "LDR9H5M3GQKXF",
   "location_name": "Medley",
-  "generated_at": "2026-12-08T18:32:08.159Z",
+  "generated_at": "2026-12-08T18:40:54.016Z",
   "source": "FlavorSchedule+Square",
   "section_count": 9,
   "item_count": 37,
@@ -94,7 +94,7 @@
           "variation_id": "MJ57QDXWDIP66LRUFQGZ46LI",
           "name": "Sugar Cookie",
           "price": "$5.35",
-          "sold_out": true,
+          "sold_out": false,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/9a22b323f9c970e543d18a884214d9d7096f3fc9/original.jpeg",
           "description": "Infused with a sugar cookie buttercream, topped with creamy sugar cookie frosting, and hand-dipped in red and green crunchy sugar sprinkles (nut allergen)"
@@ -114,7 +114,7 @@
           "variation_id": "HM7RUHVRJ3LMM3ZC7JVZ5UBG",
           "name": "Sugar Plum",
           "price": "$5.70",
-          "sold_out": true,
+          "sold_out": false,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/22e27fa11fe2e9da18ad18ad32c215bbc8580a92/original.jpeg",
           "description": "Rolled in Sparkling Sugar, infused with a house-made Plum Jam, topped with purple marzipan frosting and a dash of fairy dust sprinkles. Contains nuts"
@@ -407,6 +407,5 @@
         }
       ]
     }
-  ],
-  "inventory_patched_at": "2026-12-08T18:41:05.287Z"
+  ]
 }
