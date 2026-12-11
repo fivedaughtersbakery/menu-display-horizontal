@@ -1,7 +1,7 @@
 {
   "location_id": "LDR9H5M3GQKXF",
   "location_name": "Medley",
-  "generated_at": "2026-12-11T04:11:00.090Z",
+  "generated_at": "2026-12-11T04:21:31.042Z",
   "source": "FlavorSchedule+Square",
   "section_count": 9,
   "item_count": 37,
@@ -14,7 +14,7 @@
           "variation_id": "FRQQDQXS4UBO6GIJDFNOILIL",
           "name": "Vanilla Cream",
           "price": "$5.35",
-          "sold_out": true,
+          "sold_out": false,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/9ee3a6fe367ed69268bebeaeb65b341be808131f/original.jpeg",
           "description": "Infused and topped with vanilla buttercream, dusted generously with powdered sugar"
@@ -54,7 +54,7 @@
           "variation_id": "KRKLCZFYNCPJ3DWU5HCSGKRX",
           "name": "King Kong",
           "price": "$5.70",
-          "sold_out": true,
+          "sold_out": false,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/dab6c83f7b0bf4fe3f7f2be1370f2a00a7b58314/original.jpeg",
           "description": "Rolled in sugar, infused with vanilla buttercream, topped with maple glaze and candied bacon pieces"
@@ -64,7 +64,7 @@
           "variation_id": "5RQH6MW6MYIT2DWUU7DTJ4CJ",
           "name": "Milk Chocolate Sprinkles",
           "price": "$5.10",
-          "sold_out": true,
+          "sold_out": false,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/56a4451ba332e2eaa0c20c844705ed2837a1ea1e/original.jpeg",
           "description": "Dipped in milk chocolate and topped with naturally dyed sprinkles"
@@ -84,7 +84,7 @@
           "variation_id": "LSPH25HQ6MYNPU4GNTPAWHAH",
           "name": "Gingerbread Latte",
           "price": "$5.35",
-          "sold_out": true,
+          "sold_out": false,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/86952277a65775890f992d3a0a0e4f2b1d05b364/original.jpeg",
           "description": "Rolled in coffee sugar, topped with our gingerbread glaze, a puff of vanilla buttercream and finished with housemade ginger cookie crumbles"
@@ -94,7 +94,7 @@
           "variation_id": "MJ57QDXWDIP66LRUFQGZ46LI",
           "name": "Sugar Cookie",
           "price": "$5.35",
-          "sold_out": true,
+          "sold_out": false,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/9a22b323f9c970e543d18a884214d9d7096f3fc9/original.jpeg",
           "description": "Infused with a sugar cookie buttercream, topped with creamy sugar cookie frosting, and hand-dipped in red and green crunchy sugar sprinkles (nut allergen)"
@@ -104,7 +104,7 @@
           "variation_id": "7N6EOHVBGPSIMQ2HBBVHR7ZD",
           "name": "White Chocolate Mocha",
           "price": "$5.35",
-          "sold_out": true,
+          "sold_out": false,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e2cbe7799c7259fb0c77799d38b177a8e09ce2c2/original.jpeg",
           "description": "Hand-dipped in a white chocolate shell, topped with a coffee cream layer and garnished with a small cluster of chocolate covered coffee beans"
@@ -114,7 +114,7 @@
           "variation_id": "HM7RUHVRJ3LMM3ZC7JVZ5UBG",
           "name": "Sugar Plum",
           "price": "$5.70",
-          "sold_out": true,
+          "sold_out": false,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/22e27fa11fe2e9da18ad18ad32c215bbc8580a92/original.jpeg",
           "description": "Rolled in Sparkling Sugar, infused with a house-made Plum Jam, topped with purple marzipan frosting and a dash of fairy dust sprinkles. Contains nuts"
@@ -227,7 +227,7 @@
           "variation_id": "5TY6Q3Z77FKK3UPAPA4NSU4J",
           "name": "Paleo - Peppermint Patty",
           "price": "$4.75",
-          "sold_out": true,
+          "sold_out": false,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a9430f688624898df535b545b6af2b5b3f0b27c6/original.jpeg",
           "description": "Our chocolate peppermint paleo cake, garnished with peppermint palm whip and smothered in a paleo chocolate shell (made with gluten free ingredients)"
@@ -262,7 +262,7 @@
           "variation_id": "ZKJK47A4W4K74JP6UN3ZT345",
           "name": "Yeast Raised - Cinnamon Sugar Toast",
           "price": "$3.25",
-          "sold_out": true,
+          "sold_out": false,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/5bb0aa2bff6860206db9a312401dfc1b60873175/original.jpeg",
           "description": "(Made with vegan ingredients) dipped in melted vegan butter and rolled in cinnamon sugar"
@@ -272,7 +272,7 @@
           "variation_id": "3P6BREEJQTMVMU4IISKBMBIM",
           "name": "Yeast Raised - Sugar Cookie",
           "price": "$3.25",
-          "sold_out": true,
+          "sold_out": false,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/91581b63850f7c57dba7e18c61c40097edf171c5/original.jpeg",
           "description": "(Made with vegan ingredients, nut allergen) our yeast-raised donut dipped in sugar cookie icing and crunchy decorating sugar"
@@ -282,7 +282,7 @@
           "variation_id": "GUUAMMLNJSMQACNF4DBG3N6P",
           "name": "Yeast Raised - Apple Fritter",
           "price": "$4.00",
-          "sold_out": true,
+          "sold_out": false,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/df8d41375bcde62d6bb0db108795b176d8582811/original.jpeg",
           "description": "(Made with vegan ingredients) our yeast-raised dough studded with fresh apple pieces, fried and topped with a warm, spiced apple glaze"
@@ -380,7 +380,7 @@
           "variation_id": "PDJ2W2N6OZ4ZOOU2KXHC63LU",
           "name": "Cookie - Chocolate Chip",
           "price": "$3.50",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/beb5837fd2b7f3a2dcfc0b293aa13cb3c74930ff/original.jpeg",
           "description": "Oversized chocolate chip cookie studded with chocolate chips and sprinkled with sea salt, soft in the center"
