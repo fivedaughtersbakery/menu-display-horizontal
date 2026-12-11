@@ -217,7 +217,7 @@
           "variation_id": "RYTDUW2CCDR2L6FZLVJGYZOJ",
           "name": "Paleo - Chocolate Chip Sea Salt",
           "price": "$4.75",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/f3a30d8b36bac3f7b4a4e2de631adcf35515a49e/original.jpeg",
           "description": "Our signature chocolate chip paleo base hand-dipped in dark chocolate and sprinkled with coarse sea salt"
@@ -262,7 +262,7 @@
           "variation_id": "ZKJK47A4W4K74JP6UN3ZT345",
           "name": "Yeast Raised - Cinnamon Sugar Toast",
           "price": "$3.25",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/5bb0aa2bff6860206db9a312401dfc1b60873175/original.jpeg",
           "description": "(Made with vegan ingredients) dipped in melted vegan butter and rolled in cinnamon sugar"
@@ -282,7 +282,7 @@
           "variation_id": "GUUAMMLNJSMQACNF4DBG3N6P",
           "name": "Yeast Raised - Apple Fritter",
           "price": "$4.00",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/df8d41375bcde62d6bb0db108795b176d8582811/original.jpeg",
           "description": "(Made with vegan ingredients) our yeast-raised dough studded with fresh apple pieces, fried and topped with a warm, spiced apple glaze"
@@ -407,5 +407,6 @@
         }
       ]
     }
-  ]
+  ],
+  "inventory_patched_at": "2026-12-11T18:21:35.129Z"
 }
