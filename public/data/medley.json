@@ -1,7 +1,7 @@
 {
   "location_id": "LDR9H5M3GQKXF",
   "location_name": "Medley",
-  "generated_at": "2026-12-12T23:31:33.036Z",
+  "generated_at": "2026-12-12T23:40:38.585Z",
   "source": "FlavorSchedule+Square",
   "section_count": 9,
   "item_count": 37,
@@ -114,7 +114,7 @@
           "variation_id": "HM7RUHVRJ3LMM3ZC7JVZ5UBG",
           "name": "Sugar Plum",
           "price": "$5.70",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/22e27fa11fe2e9da18ad18ad32c215bbc8580a92/original.jpeg",
           "description": "Rolled in Sparkling Sugar, infused with a house-made Plum Jam, topped with purple marzipan frosting and a dash of fairy dust sprinkles. Contains nuts"
@@ -272,7 +272,7 @@
           "variation_id": "3P6BREEJQTMVMU4IISKBMBIM",
           "name": "Yeast Raised - Sugar Cookie",
           "price": "$3.25",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/91581b63850f7c57dba7e18c61c40097edf171c5/original.jpeg",
           "description": "(Made with vegan ingredients, nut allergen) our yeast-raised donut dipped in sugar cookie icing and crunchy decorating sugar"
