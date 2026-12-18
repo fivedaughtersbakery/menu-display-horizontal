@@ -1,7 +1,7 @@
 {
   "location_id": "L4CQJADFVPZC9",
   "location_name": "The Gulch",
-  "generated_at": "2026-12-18T15:21:20.442Z",
+  "generated_at": "2026-12-18T15:32:02.277Z",
   "source": "FlavorSchedule+Square",
   "section_count": 8,
   "item_count": 33,
@@ -374,6 +374,5 @@
         }
       ]
     }
-  ],
-  "inventory_patched_at": "2026-12-18T15:29:20.992Z"
+  ]
 }
