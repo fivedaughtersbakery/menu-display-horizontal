@@ -1,7 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { buildSections, isExcluded, fetchCatalogPrices, isFeaturedCategory, isPreorderOnly } from '../src/buildMenuFromDB.js';
+import { buildSections, isExcluded, localDayOfWeek, fetchCatalogPrices, isFeaturedCategory, isPreorderOnly } from '../src/buildMenuFromDB.js';
 import { patchMenu, menuVariationIds } from '../src/patchMenuInventory.js';
+import { DISPLAY_LOCATIONS } from '../src/lib/locations.js';
 
 const row = (sku, vid, cat = 'Hundred Layer Donuts', name = sku) =>
   ({ SKU: sku, Item_Category: cat, Item_Name: name, square_variation_id: vid, PreOrder_Only: 0 });
@@ -65,12 +66,54 @@ test('pre-order-only items are left off the menu, featured or not, mapped or not
   for (const v of [0, null, undefined]) assert.equal(isPreorderOnly({ PreOrder_Only: v }), false, String(v));
 });
 
-test('day-scoped exclusions', () => {
+test('day-scoped exclusions: All every day, Weekdays Mon–Thu, Weekend Fri–Sun', () => {
   const item = row('SKU-A', 'VAR-A');
-  const ex = [{ Exclusion_Type: 'SKU', SKU: 'SKU-A', Location: 'Medley', DaysOfWeek: 'Weekends' }];
-  assert.equal(isExcluded(item, 'Medley', ex, 6), true);   // Saturday
-  assert.equal(isExcluded(item, 'Medley', ex, 2), false);  // Tuesday
-  assert.equal(isExcluded(item, 'The Gulch', ex, 6), false);
+  const rule = DaysOfWeek => [{ Exclusion_Type: 'SKU', SKU: 'SKU-A', Location: 'Medley', DaysOfWeek }];
+  //                 Sun    Mon    Tue    Wed    Thu    Fri    Sat
+  const expected = {
+    All:      [true,  true,  true,  true,  true,  true,  true ],
+    Weekdays: [false, true,  true,  true,  true,  false, false],
+    Weekend:  [true,  false, false, false, false, true,  true ],
+  };
+  for (const [scope, days] of Object.entries(expected))
+    days.forEach((want, dow) => assert.equal(isExcluded(item, 'Medley', rule(scope), dow), want, `${scope} dow=${dow}`));
+  // Other stores are unaffected
+  assert.equal(isExcluded(item, 'The Gulch', rule('All'), 6), false);
+});
+
+test('day-scoped exclusions: any other DaysOfWeek value is ignored', () => {
+  const item = row('SKU-A', 'VAR-A');
+  for (const v of [null, undefined, '', 'Weekends', 'all', 'WEEKDAYS', 'weekend', ' All', 'All ', 'Mon', 'toString', '__proto__'])
+    for (let dow = 0; dow < 7; dow++)
+      assert.equal(isExcluded(item, 'Medley', [{ Exclusion_Type: 'SKU', SKU: 'SKU-A', Location: 'Medley', DaysOfWeek: v }], dow), false, `${JSON.stringify(v)} dow=${dow}`);
+});
+
+test('day-scoped exclusions: Category rules follow the same days', () => {
+  const item = row('SKU-A', 'VAR-A', 'Paleo');
+  const ex = [{ Exclusion_Type: 'Category', Item_Category: item.Item_Category, Location: 'Medley', DaysOfWeek: 'Weekdays' }];
+  assert.equal(isExcluded(item, 'Medley', ex, 4), true);   // Thursday
+  assert.equal(isExcluded(item, 'Medley', ex, 5), false);  // Friday
+});
+
+test("localDayOfWeek uses the store's time zone, not UTC or the host's", () => {
+  // 2026-12-12 03:30 UTC = Friday 21:30 in Nashville, already Saturday in UTC
+  const t = new Date('2026-12-12T03:30:00Z');
+  assert.equal(localDayOfWeek('America/Chicago', t), 5);
+  assert.equal(localDayOfWeek('UTC', t), 6);
+  // Midnight boundary: 06:00 UTC on Dec 11 is exactly 00:00 Friday Central (CST, UTC−6)
+  assert.equal(localDayOfWeek('America/Chicago', new Date('2026-12-11T05:59:59Z')), 4);
+  assert.equal(localDayOfWeek('America/Chicago', new Date('2026-12-11T06:00:00Z')), 5);
+  // Summer (CDT, UTC−5)
+  assert.equal(localDayOfWeek('America/Chicago', new Date('2026-07-03T04:59:59Z')), 4);
+  assert.equal(localDayOfWeek('America/Chicago', new Date('2026-07-03T05:00:00Z')), 5);
+});
+
+test('every display location has a valid time zone', () => {
+  for (const loc of DISPLAY_LOCATIONS) {
+    assert.ok(loc.timeZone, `${loc.slug} has no timeZone`);
+    const d = localDayOfWeek(loc.timeZone);
+    assert.ok(d >= 0 && d <= 6, `${loc.slug}: ${loc.timeZone} → ${d}`);
+  }
 });
 
 test('patchMenu matches single items by variation_id (the old SKU match never hit)', () => {

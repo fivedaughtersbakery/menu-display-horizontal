@@ -67,31 +67,37 @@ async function fetchExclusions(conn, year, month) {
 }
 
 /**
+ * Day of week (0=Sun … 6=Sat) at `date` in the given IANA time zone.
+ */
+export function localDayOfWeek(timeZone, date = new Date()) {
+  const wd = date.toLocaleDateString('en-US', { timeZone, weekday: 'short' });
+  return ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(wd);
+}
+
+/**
  * Returns true if the item should be excluded for this location today.
  *
- * DaysOfWeek values observed:
+ * DaysOfWeek must be exactly one of these, matching the production forecasts:
  *   'All'      — exclude every day
- *   'Weekdays' — exclude Monday–Friday only
- *   'Weekends' — exclude Saturday–Sunday only
- *   null/''    — treated as 'All'
+ *   'Weekdays' — exclude Monday–Thursday
+ *   'Weekend'  — exclude Friday–Sunday
+ * Any other value (including null, '', 'Weekends' or other casing) is ignored: the rule never applies.
  *
  * @param {object} item       - FlavorSchedule row
  * @param {string} dbName     - Location name as stored in FlavorSchedule_Exclusions
  * @param {Array}  exclusions - Rows from fetchExclusions()
- * @param {number} dow        - Day of week: 0=Sun, 1=Mon, … 6=Sat (Central time)
+ * @param {number} dow        - Day of week in the store's time zone: 0=Sun, 1=Mon, … 6=Sat
  */
 export function isExcluded(item, dbName, exclusions, dow) {
-  const isWeekday = dow >= 1 && dow <= 5;
-  const isWeekend = dow === 0 || dow === 6;
+  const appliesToday = {
+    All:      true,
+    Weekdays: dow >= 1 && dow <= 4,               // Mon–Thu
+    Weekend:  dow === 5 || dow === 6 || dow === 0, // Fri–Sun
+  };
 
   for (const ex of exclusions) {
     if (ex.Location !== dbName) continue;
-
-    // Check whether the exclusion applies today
-    const scope = (ex.DaysOfWeek || 'All').toLowerCase();
-    if (scope === 'weekdays' && isWeekend) continue;  // rule only applies weekdays
-    if (scope === 'weekends' && isWeekday) continue;  // rule only applies weekends
-    // 'all' or unrecognised → always applies
+    if (!Object.hasOwn(appliesToday, ex.DaysOfWeek) || !appliesToday[ex.DaysOfWeek]) continue;
 
     if (ex.Exclusion_Type === 'Category' && ex.Item_Category === item.Item_Category) return true;
     if (ex.Exclusion_Type === 'SKU'      && ex.SKU            === item.SKU)           return true;
@@ -326,9 +332,8 @@ export async function buildMenuFromDB({ outputDir = DEFAULT_OUTPUT_DIR } = {}) {
 
   const today = todayCST();
   const [yr, mo] = today.split('-');
-  // Day of week in Central time (0=Sun … 6=Sat) — used for day-scoped exclusions
-  const dow = new Date().toLocaleDateString('en-US', { timeZone: 'America/Chicago', weekday: 'short' });
-  const DOW = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(dow);
+  const now = new Date();
+  const dow = now.toLocaleDateString('en-US', { timeZone: 'America/Chicago', weekday: 'short' });
   console.log(`\n📅  Building menu — ${today} (${dow}, month ${mo}/${yr})`);
 
   // 1. FlavorSchedule items + exclusion rules for this month
@@ -356,8 +361,9 @@ export async function buildMenuFromDB({ outputDir = DEFAULT_OUTPUT_DIR } = {}) {
   for (const loc of DISPLAY_LOCATIONS) {
     console.log(`\n📍  ${loc.name}`);
 
-    // Apply location + day-of-week exclusions before building the menu
-    const locItems = items.filter(item => !isExcluded(item, loc.dbName, exclusions, DOW));
+    // Apply location + day-of-week exclusions (store's local day) before building the menu
+    const locDow = localDayOfWeek(loc.timeZone, now);
+    const locItems = items.filter(item => !isExcluded(item, loc.dbName, exclusions, locDow));
     const excluded = items.length - locItems.length;
     if (excluded > 0) console.log(`    Excluded: ${excluded} item(s) via FlavorSchedule_Exclusions`);
 
