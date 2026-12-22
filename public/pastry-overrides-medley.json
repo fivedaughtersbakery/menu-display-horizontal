@@ -1,5 +1,8 @@
 {
-  "_updated_at": "2026-11-18T17:09:44.342Z",
-  "sold_out": [],
-  "expires_at": null
+  "_updated_at": "2026-12-22T15:15:05.676Z",
+  "sold_out": [
+    "Cookie - Snowcap (GF)",
+    "Cookie - My Sister's Sugar Cookie"
+  ],
+  "expires_at": "2026-12-23T05:00:00.000Z"
 }
