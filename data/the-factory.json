@@ -1,7 +1,7 @@
 {
   "location_id": "ECE7YC9G73NXK",
   "location_name": "The Factory",
-  "generated_at": "2026-12-24T19:41:14.730Z",
+  "generated_at": "2026-12-24T20:11:20.311Z",
   "source": "FlavorSchedule+Square",
   "section_count": 8,
   "item_count": 33,
@@ -322,7 +322,7 @@
           "variation_id": "V7UXL2H4DUYJY253UO2BH4ZM",
           "name": "Biscuit - Bacon Egg & Cheese",
           "price": "$7.00",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://square-production.s3.amazonaws.com/files/fa29b34f51b177f6c478910f3a64f15aa708bde6/original.jpeg",
           "description": "Grab-and-Go Egg & Cheese with Caramelized Peppered Bacon on a Croissant Dough Biscuit"
