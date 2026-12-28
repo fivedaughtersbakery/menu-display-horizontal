@@ -1,7 +1,7 @@
 {
   "location_id": "L862ACB6EPKVT",
   "location_name": "5th & Broadway",
-  "generated_at": "2026-12-28T20:20:56.711Z",
+  "generated_at": "2026-12-28T20:31:46.146Z",
   "source": "FlavorSchedule+Square",
   "section_count": 8,
   "item_count": 33,
@@ -129,7 +129,7 @@
           "variation_id": "PFDBG6KRN2QBZWGRPXZOMDUC",
           "name": "Mini Purist",
           "price": "$2.75",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/d3eb6cfc121ad39e2a4447c6165ec59a58b61537/original.jpeg",
           "description": "Dipped in vanilla bean glaze"
@@ -209,7 +209,7 @@
           "variation_id": "XGVB3BNK4LODSHONPOW5DO6A",
           "name": "Yeast Raised - Purist",
           "price": "$3.00",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a6092f86b22f9f2912748af2d2505b00ae50bcea/original.jpeg",
           "description": "(Made with vegan ingredients) our yeast-raised donut hand-dipped in a vanilla bean glaze"
@@ -229,7 +229,7 @@
           "variation_id": "ZKJK47A4W4K74JP6UN3ZT345",
           "name": "Yeast Raised - Cinnamon Sugar Toast",
           "price": "$3.25",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/5bb0aa2bff6860206db9a312401dfc1b60873175/original.jpeg",
           "description": "(Made with vegan ingredients) dipped in melted vegan butter and rolled in cinnamon sugar"
@@ -367,7 +367,7 @@
           "variation_id": "6DHPUAUHTMX4IEOIN63AX5AX",
           "name": "Cookie - My Sister's Sugar Cookie",
           "price": "$3.50",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/99dd47d58670c4519df77f96b26af862f5977152/original.jpeg",
           "description": "A soft and sweet sugar cookie, lightly flavored with almond. Dipped in vanilla glaze and topped with crunchy decorating sugar (nut allergen)"
