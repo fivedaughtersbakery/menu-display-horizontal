@@ -227,7 +227,7 @@
           "variation_id": "CNXOJCAPLXUKDLROTIKQLFTL",
           "name": "Yeast Raised - Cinnamon Cream Cheese",
           "price": "$3.50",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c38075c941695e24eccdf34e7cc16aa2d5de5f3b/original.jpeg",
           "description": "Topped with cinnamon cream cheese frosting, a puff of our original cream cheese frosting and lightly dusted with cinnamon"
@@ -372,5 +372,6 @@
         }
       ]
     }
-  ]
+  ],
+  "inventory_patched_at": "2027-01-02T19:35:29.918Z"
 }
