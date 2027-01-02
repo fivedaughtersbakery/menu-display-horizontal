@@ -1,7 +1,7 @@
 {
   "location_id": "L4CQJADFVPZC9",
   "location_name": "The Gulch",
-  "generated_at": "2027-01-02T17:31:15.895Z",
+  "generated_at": "2027-01-02T17:41:52.685Z",
   "source": "FlavorSchedule+Square",
   "section_count": 8,
   "item_count": 33,
@@ -138,7 +138,7 @@
           "variation_id": "XIKKTSP54BJTGJGVSAQC3YZ3",
           "name": "Mini Strawberry Fields",
           "price": "$2.75",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/468f4dce1b320b6da7c8ccf8b8b90291a6942e01/original.jpeg",
           "description": "Topped with strawberry rose glaze and adored with naturally dyed sprinkles"
