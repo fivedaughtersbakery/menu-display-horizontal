@@ -1,7 +1,7 @@
 {
   "location_id": "LDR9H5M3GQKXF",
   "location_name": "Medley",
-  "generated_at": "2027-01-02T18:51:27.318Z",
+  "generated_at": "2027-01-02T19:00:49.723Z",
   "source": "FlavorSchedule+Square",
   "section_count": 9,
   "item_count": 37,
@@ -201,7 +201,7 @@
           "variation_id": "ANJ2OHNBWP4QPAX7UXOCA2CQ",
           "name": "Mini Orange Glaze",
           "price": "$2.75",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/07536ebda0c3aef2858274a1777f35f75bcb1ca4/original.jpeg"
         }
