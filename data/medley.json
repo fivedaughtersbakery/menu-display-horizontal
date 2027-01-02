@@ -201,7 +201,7 @@
           "variation_id": "ANJ2OHNBWP4QPAX7UXOCA2CQ",
           "name": "Mini Orange Glaze",
           "price": "$2.75",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/07536ebda0c3aef2858274a1777f35f75bcb1ca4/original.jpeg"
         }
@@ -406,5 +406,5 @@
       ]
     }
   ],
-  "inventory_patched_at": "2027-01-02T18:47:26.647Z"
+  "inventory_patched_at": "2027-01-02T18:59:26.652Z"
 }
