@@ -1,7 +1,7 @@
 {
   "location_id": "LDR9H5M3GQKXF",
   "location_name": "Medley",
-  "generated_at": "2027-01-02T19:00:49.723Z",
+  "generated_at": "2027-01-02T19:11:26.720Z",
   "source": "FlavorSchedule+Square",
   "section_count": 9,
   "item_count": 37,
@@ -94,7 +94,7 @@
           "variation_id": "LTQAZZESDLVQNBS3L35HZ6F5",
           "name": "Strawberry Fields",
           "price": "$5.35",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/2a8499d5ccdf601518145b9d09a9b94fc93cf341/original.jpeg",
           "description": "Rolled in strawberry sugar, topped with strawberry rose glaze and adorned with naturally-dyed pink sprinkles"
@@ -181,7 +181,7 @@
           "variation_id": "XBIHTUUQVY7I277OOOHUYZI5",
           "name": "Mini Cinnamon Cream Cheese",
           "price": "$3.00",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/34043c44f1c98fad443a300765fe606c05e31e60/original.jpeg",
           "description": "Topped with cinnamon cream cheese frosting, a puff of our original cream cheese frosting and dusted with cinnamon"
@@ -270,7 +270,7 @@
           "variation_id": "KMRUOKM3E3FHFECYZMMNQ7AI",
           "name": "Yeast Raised - Orange Glaze",
           "price": "$3.00",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/6623e991d6d542357403a1b05a0db21309e4a8d8/original.jpeg",
           "description": "(Made with vegan ingredients) our yeast-raised donut hand-dipped in an Orange glaze"
@@ -378,7 +378,7 @@
           "variation_id": "PDJ2W2N6OZ4ZOOU2KXHC63LU",
           "name": "Cookie - Chocolate Chip",
           "price": "$3.50",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/beb5837fd2b7f3a2dcfc0b293aa13cb3c74930ff/original.jpeg",
           "description": "Oversized chocolate chip cookie studded with chocolate chips and sprinkled with sea salt, soft in the center"
