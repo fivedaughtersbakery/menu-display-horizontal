@@ -1,7 +1,7 @@
 {
   "location_id": "LDR9H5M3GQKXF",
   "location_name": "Medley",
-  "generated_at": "2027-01-02T17:02:02.641Z",
+  "generated_at": "2027-01-02T17:31:16.249Z",
   "source": "FlavorSchedule+Square",
   "section_count": 9,
   "item_count": 37,
@@ -225,7 +225,7 @@
           "variation_id": "LK3NWKOZOGNIWYJYKBWOXSIJ",
           "name": "Paleo - Snickerdoodle",
           "price": "$4.75",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/cc547c774b527cd5cd4453ac375d96d2032a091f/original.jpeg",
           "description": "Our vanilla paleo cake topped with cinnamon coconut sugar palm whip and crunchy cinnamon crumbles"
