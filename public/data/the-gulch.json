@@ -1,7 +1,7 @@
 {
   "location_id": "L4CQJADFVPZC9",
   "location_name": "The Gulch",
-  "generated_at": "2027-01-02T18:20:36.848Z",
+  "generated_at": "2027-01-02T18:31:15.953Z",
   "source": "FlavorSchedule+Square",
   "section_count": 8,
   "item_count": 33,
@@ -94,7 +94,7 @@
           "variation_id": "LTQAZZESDLVQNBS3L35HZ6F5",
           "name": "Strawberry Fields",
           "price": "$5.35",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/2a8499d5ccdf601518145b9d09a9b94fc93cf341/original.jpeg",
           "description": "Rolled in strawberry sugar, topped with strawberry rose glaze and adorned with naturally-dyed pink sprinkles"
@@ -158,7 +158,7 @@
           "variation_id": "K7FEFP2VB3HXFAGMHQ3MHZE3",
           "name": "Mini Maple Glaze",
           "price": "$3.00",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/b1c4b5480ee523bc4e76d5400a646adba4bbe217/original.jpeg",
           "description": "Topped with maple glaze and dusted with cinnamon"
