@@ -1,7 +1,7 @@
 {
   "location_id": "LDR9H5M3GQKXF",
   "location_name": "Medley",
-  "generated_at": "2027-01-02T18:40:47.008Z",
+  "generated_at": "2027-01-02T18:51:27.318Z",
   "source": "FlavorSchedule+Square",
   "section_count": 9,
   "item_count": 37,
@@ -171,7 +171,7 @@
           "variation_id": "XIKKTSP54BJTGJGVSAQC3YZ3",
           "name": "Mini Strawberry Fields",
           "price": "$2.75",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/468f4dce1b320b6da7c8ccf8b8b90291a6942e01/original.jpeg",
           "description": "Topped with strawberry rose glaze and adored with naturally dyed sprinkles"
