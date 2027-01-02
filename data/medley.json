@@ -1,7 +1,7 @@
 {
   "location_id": "LDR9H5M3GQKXF",
   "location_name": "Medley",
-  "generated_at": "2027-01-02T17:31:16.249Z",
+  "generated_at": "2027-01-02T17:51:12.103Z",
   "source": "FlavorSchedule+Square",
   "section_count": 9,
   "item_count": 37,
@@ -405,6 +405,5 @@
         }
       ]
     }
-  ],
-  "inventory_patched_at": "2027-01-02T17:47:15.298Z"
+  ]
 }
