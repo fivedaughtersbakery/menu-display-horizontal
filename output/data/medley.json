@@ -94,7 +94,7 @@
           "variation_id": "LTQAZZESDLVQNBS3L35HZ6F5",
           "name": "Strawberry Fields",
           "price": "$5.35",
-          "sold_out": true,
+          "sold_out": false,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/2a8499d5ccdf601518145b9d09a9b94fc93cf341/original.jpeg",
           "description": "Rolled in strawberry sugar, topped with strawberry rose glaze and adorned with naturally-dyed pink sprinkles"
@@ -405,5 +405,6 @@
         }
       ]
     }
-  ]
+  ],
+  "inventory_patched_at": "2027-01-02T17:47:12.425Z"
 }
