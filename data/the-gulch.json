@@ -158,7 +158,7 @@
           "variation_id": "K7FEFP2VB3HXFAGMHQ3MHZE3",
           "name": "Mini Maple Glaze",
           "price": "$3.00",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/b1c4b5480ee523bc4e76d5400a646adba4bbe217/original.jpeg",
           "description": "Topped with maple glaze and dusted with cinnamon"
@@ -372,5 +372,6 @@
         }
       ]
     }
-  ]
+  ],
+  "inventory_patched_at": "2027-01-02T18:23:19.540Z"
 }
