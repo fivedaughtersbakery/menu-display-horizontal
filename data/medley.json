@@ -171,7 +171,7 @@
           "variation_id": "XIKKTSP54BJTGJGVSAQC3YZ3",
           "name": "Mini Strawberry Fields",
           "price": "$2.75",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/468f4dce1b320b6da7c8ccf8b8b90291a6942e01/original.jpeg",
           "description": "Topped with strawberry rose glaze and adored with naturally dyed sprinkles"
@@ -405,5 +405,6 @@
         }
       ]
     }
-  ]
+  ],
+  "inventory_patched_at": "2027-01-02T18:47:26.647Z"
 }
